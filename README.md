@@ -20,6 +20,18 @@ A simple Python GUI application showing live simulated temperature data in a plo
 python main.py
 ```
 
+## Standalone Executable
+
+A standalone executable (`main.exe`) is available in the `dist/` folder. This can be run on any Windows computer without requiring Python installation.
+
+Simply double-click `main.exe` or run it from the command line:
+
+```bash
+.\dist\main.exe
+```
+
+The executable includes all necessary dependencies and is portable.
+
 ## Features
 
 - Live simulated temperature curve
