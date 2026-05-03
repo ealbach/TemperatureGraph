@@ -30,7 +30,7 @@ Simply double-click `main.exe` or run it from the command line:
 .\dist\main.exe
 ```
 
-The executable includes all necessary dependencies and is portable.
+The executable includes all necessary dependencies and is portable. It runs as a GUI application without a console window.
 
 ## Features
 
